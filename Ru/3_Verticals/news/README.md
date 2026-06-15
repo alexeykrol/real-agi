@@ -1,3 +1,11 @@
+---
+title: "News — авторский пайплайн новостного дайджеста (курировать → комментировать → публиковать)"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # News — авторский пайплайн новостного дайджеста (курировать → комментировать → публиковать)
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/news/README.md`](../../../Eng/3_Verticals/news/README.md)

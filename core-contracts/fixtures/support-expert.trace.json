@@ -1,0 +1,38 @@
+{
+  "schema_version": "real_agi.trace.v1",
+  "trace_id": "support-expert-001",
+  "vertical_slug": "ai-support-chat-plugin",
+  "source": {
+    "kind": "real_user",
+    "label": "support escalation with user-visible friction"
+  },
+  "situation": {
+    "summary": "The expert answered correctly but failed to notice rising user frustration.",
+    "known_deficit": "behavioral signal was treated as noise"
+  },
+  "decision": {
+    "recommended_vector": "switch from answer completion to recovery and clarify the user's target state",
+    "core_organs": [
+      "reality_model",
+      "scenario_space",
+      "positioning_layer"
+    ]
+  },
+  "outcome": {
+    "source": "real_user",
+    "label": "conversation recovered and the user completed the task",
+    "client_flourishing_delta": 0.43
+  },
+  "attribution": {
+    "confidence": 0.76,
+    "basis": "recovery happened immediately after vector switch"
+  },
+  "lesson_candidate": {
+    "summary": "When frustration rises, treat the next move as navigation recovery, not answer refinement.",
+    "do_not_learn": false
+  },
+  "promotion_decision": {
+    "status": "approved",
+    "reason": "real-user consequence with sufficient attribution"
+  }
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "real-agi-core-contracts"
+version = "0.1.0"
+description = "Executable audit and core-contract harness for the Real AGI corpus."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+real-agi-corpus-audit = "tools.corpus_audit:main"
+real-agi-core-harness = "tools.core_harness:main"
+
+[tool.setuptools.packages.find]
+include = ["tools"]
+

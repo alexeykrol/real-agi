@@ -1,3 +1,11 @@
+---
+title: "AI-Test01 — Idea Intake: умное приёмное интервью для сырых идей основателей"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # AI-Test01 — Idea Intake: умное приёмное интервью для сырых идей основателей
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/ai-test01/README.md`](../../../Eng/3_Verticals/ai-test01/README.md)

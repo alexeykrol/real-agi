@@ -1,3 +1,11 @@
+---
+title: "AI Video Pipeline — an \"automated film company\" that grows a creator's channel"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # AI Video Pipeline — an "automated film company" that grows a creator's channel
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/ai-video-pipeline/README.md`](../../../Ru/3_Verticals/ai-video-pipeline/README.md)

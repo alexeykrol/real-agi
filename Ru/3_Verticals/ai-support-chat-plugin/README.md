@@ -1,3 +1,11 @@
+---
+title: "AI Support Chat Plugin — привязанный к базе знаний ассистент поддержки, который диагностирует, а не угадывает"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # AI Support Chat Plugin — привязанный к базе знаний ассистент поддержки, который диагностирует, а не угадывает
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/ai-support-chat-plugin/README.md`](../../../Eng/3_Verticals/ai-support-chat-plugin/README.md)

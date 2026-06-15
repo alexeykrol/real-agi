@@ -1,3 +1,11 @@
+---
+title: "Founder Pipeline — провести фаундера от «у меня есть ощущение» к проверенному, инвестируемому тезису"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Founder Pipeline — провести фаундера от «у меня есть ощущение» к проверенному, инвестируемому тезису
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/founder-pipeline/README.md`](../../../Eng/3_Verticals/founder-pipeline/README.md)

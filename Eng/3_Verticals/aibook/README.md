@@ -1,3 +1,11 @@
+---
+title: "aibook — a quest-game book that teaches AI mastery and ends in a personal Mentor"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # aibook — a quest-game book that teaches AI mastery and ends in a personal Mentor
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/aibook/README.md`](../../../Ru/3_Verticals/aibook/README.md)

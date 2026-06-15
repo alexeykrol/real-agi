@@ -84,9 +84,30 @@ real-agi/
 │   └── AGI/              Book on the human/AGI boundary (intro + 8 chapters)
 ├── Ru/                   ← Russian originals, identical structure
 ├── strategy/             ← Strategy memos (Russian): where to invest attention in the age of agents
+├── core-contracts/       ← Executable contract fixtures for the core invariants
+├── tools/                ← Corpus and core harness audit scripts
+├── pyproject.toml        ← Dependency-free Python entry points for the harnesses
 ├── ROADMAP.md            ← Forward view: concept → donor core → verticals → self-learning
 └── README.md
 ```
+
+### `core-contracts/` — executable invariants
+
+The repository remains primarily a concept register, but `core-contracts/` adds a
+small dependency-free harness for the architecture's non-negotiable runtime
+claims. It validates the portfolio registry and sample consequence traces:
+verticals must be registered, the core-organs order must be preserved, synthetic
+traffic can test but not become real experience, and approved lessons need
+attribution confidence.
+
+Run it with:
+
+```bash
+python tools/core_harness.py --root core-contracts --out ../outputs
+```
+
+After installing the repository in editable mode, the same harnesses are
+available as `real-agi-core-harness` and `real-agi-corpus-audit`.
 
 ### `Eng/1_Concept/` — the "Trajectories" series (conceptual core)
 

@@ -1,3 +1,11 @@
+---
+title: "AI Support Chat Plugin — a knowledge-bound support assistant that diagnoses rather than guesses"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # AI Support Chat Plugin — a knowledge-bound support assistant that diagnoses rather than guesses
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/ai-support-chat-plugin/README.md`](../../../Ru/3_Verticals/ai-support-chat-plugin/README.md)

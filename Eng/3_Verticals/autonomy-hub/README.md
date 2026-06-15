@@ -1,3 +1,11 @@
+---
+title: "Autonomy Hub — the anti-paralysis engine, specified before it is built"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Autonomy Hub — the anti-paralysis engine, specified before it is built
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/autonomy-hub/README.md`](../../../Ru/3_Verticals/autonomy-hub/README.md)

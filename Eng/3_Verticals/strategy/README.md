@@ -1,3 +1,11 @@
+---
+title: "Strategy — a personal strategic knowledge base (the corpus's own \"where to bet\" archive)"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Strategy — a personal strategic knowledge base (the corpus's own "where to bet" archive)
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/strategy/README.md`](../../../Ru/3_Verticals/strategy/README.md)

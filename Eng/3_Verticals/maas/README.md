@@ -1,3 +1,11 @@
+---
+title: "MaaS — Memory as a Service: the core's long-term memory, built as standalone infrastructure"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # MaaS — Memory as a Service: the core's long-term memory, built as standalone infrastructure
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/maas/README.md`](../../../Ru/3_Verticals/maas/README.md)

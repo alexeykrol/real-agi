@@ -1,3 +1,11 @@
+---
+title: "Autonomy Hub — антипаралич-движок, специфицированный прежде, чем он построен"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Autonomy Hub — антипаралич-движок, специфицированный прежде, чем он построен
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/autonomy-hub/README.md`](../../../Eng/3_Verticals/autonomy-hub/README.md)

@@ -1,3 +1,11 @@
+---
+title: "News — author's news-digest pipeline (curate → comment → publish)"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # News — author's news-digest pipeline (curate → comment → publish)
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/news/README.md`](../../../Ru/3_Verticals/news/README.md)

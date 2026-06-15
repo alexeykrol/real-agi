@@ -1,3 +1,11 @@
+---
+title: "06-fizika-realnosti"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 ### Chapter 6. The Wrong Physics
 
 

@@ -1,3 +1,11 @@
+---
+title: "MaaS — Memory as a Service: долговременная память ядра, построенная как самостоятельная инфраструктура"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # MaaS — Memory as a Service: долговременная память ядра, построенная как самостоятельная инфраструктура
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/maas/README.md`](../../../Eng/3_Verticals/maas/README.md)

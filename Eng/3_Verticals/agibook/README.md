@@ -1,3 +1,11 @@
+---
+title: "AGIbook — a book stated through, and as, a self-improving writing pipeline"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # AGIbook — a book stated through, and as, a self-improving writing pipeline
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/agibook/README.md`](../../../Ru/3_Verticals/agibook/README.md)

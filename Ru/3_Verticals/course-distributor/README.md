@@ -1,3 +1,11 @@
+---
+title: "Course Distributor — публикационный движок, который выкладывает готовые курсы на живые платформы"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Course Distributor — публикационный движок, который выкладывает готовые курсы на живые платформы
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/course-distributor/README.md`](../../../Eng/3_Verticals/course-distributor/README.md)

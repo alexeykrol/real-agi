@@ -1,3 +1,11 @@
+---
+title: "AI Video Pipeline — «автоматизированная киностудия», которая растит канал создателя"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # AI Video Pipeline — «автоматизированная киностудия», которая растит канал создателя
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/ai-video-pipeline/README.md`](../../../Eng/3_Verticals/ai-video-pipeline/README.md)

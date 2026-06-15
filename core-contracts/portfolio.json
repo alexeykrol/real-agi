@@ -1,0 +1,179 @@
+{
+  "schema_version": "real_agi.portfolio.v1",
+  "generated_from": "Eng/3_Verticals and Ru/3_Verticals",
+  "minimum_attribution_confidence": 0.7,
+  "core_invariants": [
+    {
+      "id": "one_core_many_verticals",
+      "claim": "Verticals are domain specifics over one core, not separate AIs."
+    },
+    {
+      "id": "labeled_consequences_only",
+      "claim": "Self-learning is based on situation -> decision -> outcome -> correction."
+    },
+    {
+      "id": "synthetic_is_test_not_experience",
+      "claim": "Synthetic traffic is allowed for testing and hardening, but cannot be promoted as real experience."
+    },
+    {
+      "id": "flourishing_fitness_function",
+      "claim": "The deterministic invariant is: a win = the client's flourishing."
+    }
+  ],
+  "verticals": [
+    {
+      "slug": "agibook",
+      "source_docs": [
+        "Eng/3_Verticals/agibook/README.md",
+        "Ru/3_Verticals/agibook/README.md"
+      ]
+    },
+    {
+      "slug": "ai-support-chat-plugin",
+      "source_docs": [
+        "Eng/3_Verticals/ai-support-chat-plugin/README.md",
+        "Ru/3_Verticals/ai-support-chat-plugin/README.md"
+      ]
+    },
+    {
+      "slug": "ai-test01",
+      "source_docs": [
+        "Eng/3_Verticals/ai-test01/README.md",
+        "Ru/3_Verticals/ai-test01/README.md"
+      ]
+    },
+    {
+      "slug": "ai-video-pipeline",
+      "source_docs": [
+        "Eng/3_Verticals/ai-video-pipeline/README.md",
+        "Ru/3_Verticals/ai-video-pipeline/README.md"
+      ]
+    },
+    {
+      "slug": "aibook",
+      "source_docs": [
+        "Eng/3_Verticals/aibook/README.md",
+        "Ru/3_Verticals/aibook/README.md"
+      ]
+    },
+    {
+      "slug": "autonomy-hub",
+      "source_docs": [
+        "Eng/3_Verticals/autonomy-hub/README.md",
+        "Ru/3_Verticals/autonomy-hub/README.md"
+      ]
+    },
+    {
+      "slug": "course-distributor",
+      "source_docs": [
+        "Eng/3_Verticals/course-distributor/README.md",
+        "Ru/3_Verticals/course-distributor/README.md"
+      ]
+    },
+    {
+      "slug": "course-producer",
+      "source_docs": [
+        "Eng/3_Verticals/course-producer/README.md",
+        "Ru/3_Verticals/course-producer/README.md"
+      ]
+    },
+    {
+      "slug": "essays-claude",
+      "source_docs": [
+        "Eng/3_Verticals/essays-claude/README.md",
+        "Ru/3_Verticals/essays-claude/README.md"
+      ]
+    },
+    {
+      "slug": "expert-constructor-core",
+      "source_docs": [
+        "Eng/3_Verticals/expert-constructor-core/README.md",
+        "Ru/3_Verticals/expert-constructor-core/README.md"
+      ]
+    },
+    {
+      "slug": "fastbank",
+      "source_docs": [
+        "Eng/3_Verticals/fastbank/README.md",
+        "Ru/3_Verticals/fastbank/README.md"
+      ]
+    },
+    {
+      "slug": "founder-pipeline",
+      "source_docs": [
+        "Eng/3_Verticals/founder-pipeline/README.md",
+        "Ru/3_Verticals/founder-pipeline/README.md"
+      ]
+    },
+    {
+      "slug": "maas",
+      "source_docs": [
+        "Eng/3_Verticals/maas/README.md",
+        "Ru/3_Verticals/maas/README.md"
+      ]
+    },
+    {
+      "slug": "mentoring",
+      "source_docs": [
+        "Eng/3_Verticals/mentoring/README.md",
+        "Ru/3_Verticals/mentoring/README.md"
+      ]
+    },
+    {
+      "slug": "news",
+      "source_docs": [
+        "Eng/3_Verticals/news/README.md",
+        "Ru/3_Verticals/news/README.md"
+      ]
+    },
+    {
+      "slug": "ontology",
+      "source_docs": [
+        "Eng/3_Verticals/ontology/README.md",
+        "Ru/3_Verticals/ontology/README.md"
+      ]
+    },
+    {
+      "slug": "questions",
+      "source_docs": [
+        "Eng/3_Verticals/questions/README.md",
+        "Ru/3_Verticals/questions/README.md"
+      ]
+    },
+    {
+      "slug": "saved-downloader",
+      "source_docs": [
+        "Eng/3_Verticals/saved-downloader/README.md",
+        "Ru/3_Verticals/saved-downloader/README.md"
+      ]
+    },
+    {
+      "slug": "simple-cutter",
+      "source_docs": [
+        "Eng/3_Verticals/simple-cutter/README.md",
+        "Ru/3_Verticals/simple-cutter/README.md"
+      ]
+    },
+    {
+      "slug": "strategy",
+      "source_docs": [
+        "Eng/3_Verticals/strategy/README.md",
+        "Ru/3_Verticals/strategy/README.md"
+      ]
+    },
+    {
+      "slug": "synthetic-traffic-console",
+      "source_docs": [
+        "Eng/3_Verticals/synthetic-traffic-console/README.md",
+        "Ru/3_Verticals/synthetic-traffic-console/README.md"
+      ]
+    },
+    {
+      "slug": "tracking",
+      "source_docs": [
+        "Eng/3_Verticals/tracking/README.md",
+        "Ru/3_Verticals/tracking/README.md"
+      ]
+    }
+  ]
+}

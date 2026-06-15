@@ -1,3 +1,11 @@
+---
+title: "Вертикали — архитектура, подтверждённая практикой"
+type: section_index
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Вертикали — архитектура, подтверждённая практикой
 
 > **English counterpart:** [`Eng/3_Verticals/README.md`](../../Eng/3_Verticals/README.md)

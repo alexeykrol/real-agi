@@ -1,3 +1,11 @@
+---
+title: "Verticals — The Architecture, Confirmed in Practice"
+type: section_index
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Verticals — The Architecture, Confirmed in Practice
 
 > **Russian counterpart:** [`Ru/3_Verticals/README.md`](../../Ru/3_Verticals/README.md)

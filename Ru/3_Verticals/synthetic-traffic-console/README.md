@@ -1,3 +1,11 @@
+---
+title: "Synthetic Traffic Console — операторская рубка над контуром обучения на синтетическом трафике"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Synthetic Traffic Console — операторская рубка над контуром обучения на синтетическом трафике
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/synthetic-traffic-console/README.md`](../../../Eng/3_Verticals/synthetic-traffic-console/README.md)

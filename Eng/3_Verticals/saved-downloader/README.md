@@ -1,3 +1,11 @@
+---
+title: "Saved Downloader — turning your saved posts into a personal domain expert that leads you to a plan"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Saved Downloader — turning your saved posts into a personal domain expert that leads you to a plan
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/saved-downloader/README.md`](../../../Ru/3_Verticals/saved-downloader/README.md)

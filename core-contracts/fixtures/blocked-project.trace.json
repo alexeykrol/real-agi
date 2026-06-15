@@ -1,0 +1,38 @@
+{
+  "schema_version": "real_agi.trace.v1",
+  "trace_id": "autonomy-hub-001",
+  "vertical_slug": "autonomy-hub",
+  "source": {
+    "kind": "operator_review",
+    "label": "project blocker replay"
+  },
+  "situation": {
+    "summary": "A project repeats the same failed unblock step three times.",
+    "known_deficit": "strategy switching threshold is not yet calibrated"
+  },
+  "decision": {
+    "recommended_vector": "switch unblock strategy and record the repeated failure as a blocker pattern",
+    "core_organs": [
+      "reality_model",
+      "scenario_space",
+      "positioning_layer"
+    ]
+  },
+  "outcome": {
+    "source": "operator_review",
+    "label": "operator agrees the pattern is useful but asks for more traces",
+    "client_flourishing_delta": 0.21
+  },
+  "attribution": {
+    "confidence": 0.61,
+    "basis": "useful pattern, but no repeated live outcome yet"
+  },
+  "lesson_candidate": {
+    "summary": "After repeated failure, change the angle of attack before declaring the project blocked.",
+    "do_not_learn": false
+  },
+  "promotion_decision": {
+    "status": "needs_more_evidence",
+    "reason": "attribution confidence is below the promotion threshold"
+  }
+}

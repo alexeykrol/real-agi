@@ -1,3 +1,11 @@
+---
+title: "Expert Constructor Core — a constructor for grounded domain expert AI-chats"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Expert Constructor Core — a constructor for grounded domain expert AI-chats
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/expert-constructor-core/README.md`](../../../Ru/3_Verticals/expert-constructor-core/README.md)

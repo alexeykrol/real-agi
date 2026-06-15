@@ -1,3 +1,11 @@
+---
+title: "Course Producer — content-production engine that turns an expert's raw material into a deployed course"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Course Producer — content-production engine that turns an expert's raw material into a deployed course
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/course-producer/README.md`](../../../Ru/3_Verticals/course-producer/README.md)

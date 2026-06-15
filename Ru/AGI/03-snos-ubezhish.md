@@ -1,3 +1,11 @@
+---
+title: "03-snos-ubezhish"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 ### Глава 3. Снос гуманитарных убежищ
 
 

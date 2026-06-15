@@ -1,3 +1,11 @@
+---
+title: "04-paradoks-intellekta"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 ### Глава 4. Парадокс интеллекта
 
 

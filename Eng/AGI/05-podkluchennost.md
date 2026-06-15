@@ -1,3 +1,11 @@
+---
+title: "05-podkluchennost"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 ### Chapter 5. Connectedness
 
 

@@ -1,3 +1,11 @@
+---
+title: "essays-claude — самообучающаяся агентная организация: цикл ядра «учиться на последствиях», в действии"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # essays-claude — самообучающаяся агентная организация: цикл ядра «учиться на последствиях», в действии
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/essays-claude/README.md`](../../../Eng/3_Verticals/essays-claude/README.md)

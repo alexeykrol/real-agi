@@ -1,3 +1,11 @@
+---
+title: "Founder Pipeline — leading a founder from \"I have a feeling\" to a validated, fundable thesis"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Founder Pipeline — leading a founder from "I have a feeling" to a validated, fundable thesis
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/founder-pipeline/README.md`](../../../Ru/3_Verticals/founder-pipeline/README.md)

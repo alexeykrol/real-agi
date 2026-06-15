@@ -1,3 +1,11 @@
+---
+title: "FastBank — an AI capability-transfer program for an enterprise, packaged as a repeatable consulting pipeline"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # FastBank — an AI capability-transfer program for an enterprise, packaged as a repeatable consulting pipeline
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/fastbank/README.md`](../../../Ru/3_Verticals/fastbank/README.md)

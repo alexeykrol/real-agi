@@ -1,3 +1,11 @@
+---
+title: "Course Distributor — the publishing engine that puts finished courses on live platforms"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Course Distributor — the publishing engine that puts finished courses on live platforms
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/course-distributor/README.md`](../../../Ru/3_Verticals/course-distributor/README.md)

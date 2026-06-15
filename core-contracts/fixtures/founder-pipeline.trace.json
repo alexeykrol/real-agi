@@ -1,0 +1,38 @@
+{
+  "schema_version": "real_agi.trace.v1",
+  "trace_id": "founder-pipeline-001",
+  "vertical_slug": "founder-pipeline",
+  "source": {
+    "kind": "real_user",
+    "label": "early founder idea-enrichment session"
+  },
+  "situation": {
+    "summary": "Founder has a vague AI workflow idea and cannot state a fundable thesis.",
+    "known_deficit": "market framing and readiness criteria are unclear"
+  },
+  "decision": {
+    "recommended_vector": "run guided enrichment until the marginal-value rule stops asking",
+    "core_organs": [
+      "reality_model",
+      "scenario_space",
+      "positioning_layer"
+    ]
+  },
+  "outcome": {
+    "source": "real_user",
+    "label": "structured idea profile produced",
+    "client_flourishing_delta": 0.64
+  },
+  "attribution": {
+    "confidence": 0.82,
+    "basis": "readiness gate and downstream memo quality both improved"
+  },
+  "lesson_candidate": {
+    "summary": "Stop asking once each new question adds less than the readiness threshold.",
+    "do_not_learn": false
+  },
+  "promotion_decision": {
+    "status": "approved",
+    "reason": "real consequence with adequate attribution"
+  }
+}

@@ -1,3 +1,11 @@
+---
+title: "Questions — движок структурированного интейка, который строит модель реальности из людей"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Questions — движок структурированного интейка, который строит модель реальности из людей
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/questions/README.md`](../../../Eng/3_Verticals/questions/README.md)

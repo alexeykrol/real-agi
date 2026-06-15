@@ -1,3 +1,11 @@
+---
+title: "aibook — книга-квест, которая обучает мастерству ИИ и завершается персональным Ментором"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # aibook — книга-квест, которая обучает мастерству ИИ и завершается персональным Ментором
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/aibook/README.md`](../../../Eng/3_Verticals/aibook/README.md)

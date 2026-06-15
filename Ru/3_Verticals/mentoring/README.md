@@ -1,3 +1,11 @@
+---
+title: "Менторинг — навигация по жизни и карьере, канонически первая вертикаль корпуса"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Менторинг — навигация по жизни и карьере, канонически первая вертикаль корпуса
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/mentoring/README.md`](../../../Eng/3_Verticals/mentoring/README.md)

@@ -1,3 +1,11 @@
+---
+title: "Mentoring — life & career navigation, the corpus's canonical first vertical"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Mentoring — life & career navigation, the corpus's canonical first vertical
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/mentoring/README.md`](../../../Ru/3_Verticals/mentoring/README.md)

@@ -1,3 +1,11 @@
+---
+title: "Tracking — the navigator turned on itself: ranking where to invest the scarcest resource, time"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Tracking — the navigator turned on itself: ranking where to invest the scarcest resource, time
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/tracking/README.md`](../../../Ru/3_Verticals/tracking/README.md)

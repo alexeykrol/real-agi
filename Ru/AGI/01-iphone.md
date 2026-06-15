@@ -1,3 +1,11 @@
+---
+title: "[Рабочее название]"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # [Рабочее название]
 
 *Черновик — введение и Глава 1*

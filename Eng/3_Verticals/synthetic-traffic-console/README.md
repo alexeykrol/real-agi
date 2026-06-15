@@ -1,3 +1,11 @@
+---
+title: "Synthetic Traffic Console — the operator cockpit over the synthetic-traffic learning loop"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Synthetic Traffic Console — the operator cockpit over the synthetic-traffic learning loop
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/synthetic-traffic-console/README.md`](../../../Ru/3_Verticals/synthetic-traffic-console/README.md)

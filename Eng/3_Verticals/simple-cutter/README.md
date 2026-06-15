@@ -1,3 +1,11 @@
+---
+title: "Simple Cutter — automated post-production for recorded talks"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Simple Cutter — automated post-production for recorded talks
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/simple-cutter/README.md`](../../../Ru/3_Verticals/simple-cutter/README.md)

@@ -1,3 +1,11 @@
+---
+title: "AI-Test01 — Idea Intake: a smart admission interview for raw founder ideas"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # AI-Test01 — Idea Intake: a smart admission interview for raw founder ideas
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/ai-test01/README.md`](../../../Ru/3_Verticals/ai-test01/README.md)

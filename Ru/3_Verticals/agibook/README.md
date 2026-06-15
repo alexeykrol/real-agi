@@ -1,3 +1,11 @@
+---
+title: "AGIbook — книга, изложенная через самосовершенствующийся пайплайн письма и являющаяся им"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # AGIbook — книга, изложенная через самосовершенствующийся пайплайн письма и являющаяся им
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/agibook/README.md`](../../../Eng/3_Verticals/agibook/README.md)

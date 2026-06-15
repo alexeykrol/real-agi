@@ -1,3 +1,11 @@
+---
+title: "08-mashina-ontologicheskogo-poiska"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 ### Глава 8. Машина онтологического поиска
 
 

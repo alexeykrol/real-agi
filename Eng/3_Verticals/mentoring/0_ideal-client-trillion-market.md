@@ -1,3 +1,11 @@
+---
+title: "AI-Mediated Growth Infrastructure"
+type: article
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # AI-Mediated Growth Infrastructure
 
 ### A Concept Document on the Ideal Client and the Trillion-Dollar Market

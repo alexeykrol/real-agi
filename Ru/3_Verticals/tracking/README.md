@@ -1,3 +1,11 @@
+---
+title: "Tracking — навигатор, повёрнутый на самого себя: ранжирование того, куда вложить самый дефицитный ресурс — время"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Tracking — навигатор, повёрнутый на самого себя: ранжирование того, куда вложить самый дефицитный ресурс — время
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/tracking/README.md`](../../../Eng/3_Verticals/tracking/README.md)

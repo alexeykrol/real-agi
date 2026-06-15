@@ -1,3 +1,11 @@
+---
+title: "Ontology — вымышленная вселенная как база знаний и прото-язык ядра"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Ontology — вымышленная вселенная как база знаний и прото-язык ядра
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/ontology/README.md`](../../../Eng/3_Verticals/ontology/README.md)

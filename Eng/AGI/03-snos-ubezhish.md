@@ -1,3 +1,11 @@
+---
+title: "03-snos-ubezhish"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 ### Chapter 3. Demolishing the Humanist Sanctuaries
 
 

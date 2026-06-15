@@ -1,4 +1,6 @@
 .DS_Store
+__pycache__/
+*.pyc
 
 # Process / working material — local-only, never pushed (privacy).
 # The author-dialogue journal and the raw vertical-intake profiles can

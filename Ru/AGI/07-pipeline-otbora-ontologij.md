@@ -1,3 +1,11 @@
+---
+title: "07-pipeline-otbora-ontologij"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 ### Глава 7. От метафизики к эксперименту
 
 

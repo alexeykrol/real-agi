@@ -1,3 +1,11 @@
+---
+title: "02-agi-not-llm"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 ### Chapter 2. Not LLM, but AGI
 
 

@@ -1,3 +1,11 @@
+---
+title: "Ontology — a fictional universe as a knowledge base, and the proto-language of the core"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Ontology — a fictional universe as a knowledge base, and the proto-language of the core
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/ontology/README.md`](../../../Ru/3_Verticals/ontology/README.md)

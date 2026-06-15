@@ -1,3 +1,11 @@
+---
+title: "Course Producer — контент-производственный движок, превращающий сырой материал эксперта в задеплоенный курс"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Course Producer — контент-производственный движок, превращающий сырой материал эксперта в задеплоенный курс
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/course-producer/README.md`](../../../Eng/3_Verticals/course-producer/README.md)

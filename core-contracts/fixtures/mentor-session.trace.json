@@ -1,0 +1,38 @@
+{
+  "schema_version": "real_agi.trace.v1",
+  "trace_id": "mentoring-001",
+  "vertical_slug": "mentoring",
+  "source": {
+    "kind": "operator_review",
+    "label": "mentor reviewed a blocked-client reroute"
+  },
+  "situation": {
+    "summary": "Client wants a prestige move that improves career status but creates family and health debt.",
+    "known_deficit": "single-axis optimization"
+  },
+  "decision": {
+    "recommended_vector": "reject the prestige-only branch and build a smaller move that preserves the family/health cone",
+    "core_organs": [
+      "reality_model",
+      "scenario_space",
+      "positioning_layer"
+    ]
+  },
+  "outcome": {
+    "source": "operator_review",
+    "label": "mentor marks the reroute as aligned with flourishing",
+    "client_flourishing_delta": 0.71
+  },
+  "attribution": {
+    "confidence": 0.91,
+    "basis": "the chosen path preserved multiple life axes and avoided a known collapse mode"
+  },
+  "lesson_candidate": {
+    "summary": "Treat cross-axis debt as a blocker, not as an acceptable cost of a career win.",
+    "do_not_learn": false
+  },
+  "promotion_decision": {
+    "status": "approved",
+    "reason": "operator-labeled consequence protects the fitness invariant"
+  }
+}

@@ -1,3 +1,11 @@
+---
+title: "essays-claude — a self-learning agent organization: the core's \"learn from consequences\" loop, running"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # essays-claude — a self-learning agent organization: the core's "learn from consequences" loop, running
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/essays-claude/README.md`](../../../Ru/3_Verticals/essays-claude/README.md)

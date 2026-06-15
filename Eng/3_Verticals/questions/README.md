@@ -1,3 +1,11 @@
+---
+title: "Questions — a structured intake engine that builds a reality model from people"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # Questions — a structured intake engine that builds a reality model from people
 
 > **Up:** [Verticals — the portfolio](../README.md) · **Russian counterpart:** [`Ru/3_Verticals/questions/README.md`](../../../Ru/3_Verticals/questions/README.md)

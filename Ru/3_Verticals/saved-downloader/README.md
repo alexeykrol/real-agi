@@ -1,3 +1,11 @@
+---
+title: "Saved Downloader — превращение ваших сохранённых постов в персонального доменного эксперта, который ведёт вас к плану"
+type: project_card
+status: draft
+register: public
+author: Alex Krol
+lang: ru
+---
 # Saved Downloader — превращение ваших сохранённых постов в персонального доменного эксперта, который ведёт вас к плану
 
 > **Вверх:** [Вертикали — портфель](../README.md) · **English counterpart:** [`Eng/3_Verticals/saved-downloader/README.md`](../../../Eng/3_Verticals/saved-downloader/README.md)

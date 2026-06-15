@@ -84,9 +84,30 @@ real-agi/
 │   └── AGI/              Книга о границе человек/AGI (введение + 8 глав)
 ├── Eng/                  ← основной язык (американский английский), идентичная структура
 ├── strategy/             ← стратегические заметки (рус.): куда инвестировать внимание в эпоху агентов
+├── core-contracts/       ← исполняемые contract fixtures для инвариантов ядра
+├── tools/                ← скрипты аудита корпуса и core harness
+├── pyproject.toml        ← dependency-free Python entry points для harness
 ├── ROADMAP_RU.md         ← взгляд вперёд: концепция → ядро-донор → вертикали → самообучение
 └── README.md
 ```
+
+### `core-contracts/` — исполняемые инварианты
+
+Репозиторий остаётся прежде всего регистром концепции, но `core-contracts/`
+добавляет маленький dependency-free harness для runtime-утверждений архитектуры.
+Он валидирует реестр вертикалей и примеры consequence traces: вертикаль должна
+быть зарегистрирована, порядок органов ядра должен сохраняться, синтетический
+трафик может тестировать систему, но не становиться реальным опытом, а approved
+lesson требует attribution confidence.
+
+Запуск:
+
+```bash
+python tools/core_harness.py --root core-contracts --out ../outputs
+```
+
+После editable-install те же проверки доступны как `real-agi-core-harness` и
+`real-agi-corpus-audit`.
 
 ### `Ru/1_Concept/` — серия «Траектории» (концептуальное ядро)
 

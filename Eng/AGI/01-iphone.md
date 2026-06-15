@@ -1,3 +1,11 @@
+---
+title: "[Working Title]"
+type: book_chapter
+status: draft
+register: public
+author: Alex Krol
+lang: en
+---
 # [Working Title]
 
 *Draft — Introduction and Chapter 1*
