@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="34" viewBox="0 0 156 34" role="img" aria-labelledby="title">
+  <title id="title">Видение проекта v0.3</title>
+  <rect x=".5" y=".5" width="155" height="33" rx="8" fill="#102630" stroke="#41616a"/>
+  <circle cx="16" cy="17" r="4" fill="#f2b476"/>
+  <text x="28" y="21.5" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="650" font-size="12" fill="#eef5f5">Видение</text>
+  <rect x="88" y="6" width="43" height="22" rx="5" fill="#f2b476"/>
+  <text x="109.5" y="20.9" text-anchor="middle" font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="750" font-size="11" fill="#102630">v0.3</text>
+  <path d="M139 17h7m-3-3 3 3-3 3" fill="none" stroke="#f2b476" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
