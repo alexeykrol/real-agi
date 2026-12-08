@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Архив/ontology"
+		},
+		{
+			"path": "../../../books_ontology"
+		},
+		{
+			"path": "../../../books_simulation"
+		},
+		{
+			"path": "../../AGIbook"
+		},
+		{
+			"path": "../../santacruz"
+		},
+		{
+			"path": "../../tcr"
+		},
+		{
+			"path": "../aibook"
+		}
+	],
+	"settings": {}
+}
